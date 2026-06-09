@@ -1,0 +1,22 @@
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor / local tools
+.vscode/
+.idea/
+.playwright-mcp/
+*.swp
+*~
+
+# Local logs (collector also writes to Documents/AI_News)
+*.log
+
+# Frontend build
+web/node_modules/
+dist-web/
+
+# Stale artifacts from pre-SPA migration
+static/
+templates/

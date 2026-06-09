@@ -1,0 +1,307 @@
+{
+  "date": "2026-06-09",
+  "curated": true,
+  "generated_at": "2026-06-09T07:33:50.260Z",
+  "footer": "📊 本次共收集 22 条新闻 | 按 ai-news-collector 技能多维度工作流采集 | 覆盖维度：A/B/C/D/E/F | 更新时间：2026-06-09 15:21 CST",
+  "total": 22,
+  "items": [
+    {
+      "rank": 1,
+      "title": "Tim Cook 告别演讲：Apple WWDC 2026 发布 Siri AI，底层架构接入 Google Gemini",
+      "description": "Tim Cook 以 CEO 身份发表最后一次 WWDC 演讲，宣布全面重建的 Siri AI 由 Google Gemini 驱动，iOS 27 同日发布 Beta 1，Claude 首次进入 iPhone。Cook 将于 9 月 1 日卸任，由 John Ternus 接任。",
+      "link": "https://www.macrumors.com/2026/06/08/apple-reveals-new-ai-architecture/",
+      "sources": [
+        "🔗 MacRumors",
+        "🔗 TechCrunch",
+        "🔗 Wired"
+      ],
+      "additional_links": [
+        {
+          "url": "https://techcrunch.com/2026/06/08/wwdc-2026-everything-announced-on-siri-ai-os-27-apple-intelligence-and-more/",
+          "source": "🔗 TechCrunch"
+        },
+        {
+          "url": "https://www.wired.com/story/apples-new-siri-ai-is-ready-to-get-personal/",
+          "source": "🔗 Wired"
+        }
+      ],
+      "heat_level": "hot",
+      "stars": 5
+    },
+    {
+      "rank": 2,
+      "title": "OpenAI 跟随 Anthropic 秘密提交 IPO 招股书 (S-1)，目标估值 1 万亿美元",
+      "description": "OpenAI 于 6 月 8 日提交 S-1，紧接 Anthropic 一周之后，三巨头（SpaceX/Anthropic/OpenAI）万亿级 IPO 超级周期正式开启。OpenAI 表示&quot;可能需要一阵子&quot;，预计最早 2026 年 9 月。",
+      "link": "https://openai.com/index/openai-submits-confidential-s-1/",
+      "sources": [
+        "🔗 OpenAI 官方",
+        "🔗 Wired",
+        "🔗 Nikkei Asia"
+      ],
+      "additional_links": [
+        {
+          "url": "https://www.wired.com/story/openai-confidentially-files-for-ipo/",
+          "source": "🔗 Wired"
+        },
+        {
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/openai-follows-anthropic-in-filing-for-us-ipo",
+          "source": "🔗 Nikkei Asia"
+        }
+      ],
+      "heat_level": "hot",
+      "stars": 5
+    },
+    {
+      "rank": 3,
+      "title": "SpaceX IPO 定价 135 美元，估值 1.75 万亿美元，史上最大 IPO",
+      "description": "SpaceX 完成 750 亿美元融资轮，高盛和摩根士丹利联合承销，马斯克仍持有约 40% 股份和 80% 投票权。定价 6 月 11 日，交易 6 月 12 日开始。",
+      "link": "https://www.thenew.money/article/spacex-prices-historic-ipo-financing-round",
+      "sources": [
+        "🔗 The New Money",
+        "🔗 TechFastForward"
+      ],
+      "additional_links": [
+        {
+          "url": "https://techfastforward.com/articles/spacex-roadshow-signals-36t-ai-ipo-supercycle-2026",
+          "source": "🔗 TechFastForward"
+        }
+      ],
+      "heat_level": "hot",
+      "stars": 5
+    },
+    {
+      "rank": 4,
+      "title": "Anthropic Claude Code 创始人：我已 8 个月不亲手写代码，同时调度数万个 AI Agent",
+      "description": "Boris Cherny 在 Fortune Brainstorm Tech 2026 上透露，他不再手动编码，而是指挥 Claude Code 多 Agent 舰队——有时上万个同时工作——自主编写、审查甚至构思新功能。Anthropic 内部所有代码现由 Claude Code 编写，2026 年以来代码产出增长 8 倍，Claude Code 占 GitHub 全部提交约 4%。",
+      "link": "https://opentools.ai/news/anthropic-claude-code-creator-manages-tens-thousands-ai-agents",
+      "sources": [
+        "🔗 OpenTools"
+      ],
+      "additional_links": [],
+      "heat_level": "hot",
+      "stars": 5
+    },
+    {
+      "rank": 5,
+      "title": "GitHub Copilot 按 Token 计费引爆&quot;Tokenpocalypse&quot;，开发者账单从  飙至",
+      "description": "GitHub Copilot 转向 Token 计费模式后，部分开发者账单一夜暴涨 25 倍，被社区称为&quot;Tokenpocalypse&quot;。这标志着 VC 补贴 AI 时代的结束，AI 定价格局面临全面重构。",
+      "link": "https://opentools.ai/news/anthropic-claude-code-creator-manages-tens-thousands-ai-agents",
+      "sources": [
+        "🔗 OpenTools"
+      ],
+      "additional_links": [],
+      "heat_level": "hot",
+      "stars": 5
+    },
+    {
+      "rank": 6,
+      "title": "Anthropic Claude Opus 4.8 发布，预告更高智力的 Mythos 系列即将问世",
+      "description": "Anthropic 发布 Claude Opus 4.8，推理和代码能力进一步提升，Dynamic Workflows 支持用户控制推理力度。同时预告 Project Glasswing 下的 Claude Mythos 将在数周内向全量客户开放。",
+      "link": "https://www.anthropic.com/news/claude-opus-4-8",
+      "sources": [
+        "🔗 Anthropic 官方"
+      ],
+      "additional_links": [],
+      "heat_level": "mid",
+      "stars": 3
+    },
+    {
+      "rank": 7,
+      "title": "前 Meta 科学家 Tian 创办 Recursive Superintelligence，获 .5 亿融资，估值 .5 亿",
+      "description": "Yuandong Tian（前 Meta FAIR 研究员总监）创办的 Recursive Superintelligence 从隐身状态现身，核心方向是让 AI 自主改进自身。GV 和 Greycroft 领投，NVIDIA 和 AMD 参投。公司不足 30 人，尚未发布产品。",
+      "link": "https://www.techtimes.com/articles/317947/20260607/self-improving-ai-draws-650-million-ex-meta-scientist-tian-bets-models-build-models.htm",
+      "sources": [
+        "🔗 TechTimes"
+      ],
+      "additional_links": [],
+      "heat_level": "mid",
+      "stars": 3
+    },
+    {
+      "rank": 8,
+      "title": "小米 MiMo-V2.5-Pro-UltraSpeed：万亿参数模型推理速度突破 1000 tokens/s",
+      "description": "小米与 TileRT 联合发布 MiMo-V2.5-Pro-UltraSpeed，在普通 8 GPU 商用节点上首次实现万亿参数模型 1000+ tokens/s 解码速度，采用 FP4 量化 + DFlash 推测解码 + 模型系统协同设计。",
+      "link": "https://mimo.xiaomi.com/blog/mimo-tilert-1000tps",
+      "sources": [
+        "🔗 小米官方博客"
+      ],
+      "additional_links": [],
+      "heat_level": "mid",
+      "stars": 3
+    },
+    {
+      "rank": 9,
+      "title": "Moonshot AI（月之暗面）寻求  亿估值，6 个月暴涨 7 倍",
+      "description": "Kimi 开发商月之暗面开启新一轮融资，寻求 20 亿美元注资，估值从去年 12 月的 40 亿美元飙升至 300 亿美元。6 个月内第 3 轮融资，总计约 39 亿美元。ARR 突破 2 亿美元。",
+      "link": "https://thenextweb.com/news/moonshot-ai-kimi-30-billion-valuation-china-ai-race",
+      "sources": [
+        "🔗 The Next Web"
+      ],
+      "additional_links": [],
+      "heat_level": "mid",
+      "stars": 3
+    },
+    {
+      "rank": 10,
+      "title": "AI 聊天机器人市场份额：ChatGPT 54.7% / Gemini 27.4% / Claude 暴涨 306%",
+      "description": "2026 年 6 月 AI 聊天市场份额格局：ChatGPT 仍占 54.7%，Gemini 27.4%，Claude 同比增长 306%。",
+      "link": "https://www.buildfastwithai.com/blogs/ai-news-today-june-8-2026",
+      "sources": [
+        "🔗 BuildFastWithAI"
+      ],
+      "additional_links": [],
+      "heat_level": "mid",
+      "stars": 3
+    },
+    {
+      "rank": 11,
+      "title": "Google 发布 Gemma 4 12B：16GB 内存即可本地运行的多模态模型",
+      "description": "Google 发布 Gemma 4 12B，采用无编码器统一架构，视觉和音频输入直接进入 LLM 骨干，支持原生音频输入，16GB VRAM 即可本地运行，Apache 2.0 开源许可。",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemma-4-12b/",
+      "sources": [
+        "🔗 Google Blog"
+      ],
+      "additional_links": [],
+      "heat_level": "low",
+      "stars": 1
+    },
+    {
+      "rank": 12,
+      "title": "Perplexity 推出 Search as Code：AI 模型可自主编写搜索管道",
+      "description": "Perplexity 发布 Search as Code 架构，让 AI 模型用 Python 编写自己的搜索管道而非调用固定 API，Token 消耗降低 85%，研究基准超越 OpenAI 和 Anthropic。",
+      "link": "https://opentools.ai/news/anthropic-claude-code-creator-manages-tens-thousands-ai-agents",
+      "sources": [
+        "🔗 OpenTools"
+      ],
+      "additional_links": [],
+      "heat_level": "low",
+      "stars": 1
+    },
+    {
+      "rank": 13,
+      "title": "Perplexity 为 Comet AI 浏览器融资  亿，估值近  亿",
+      "description": "Perplexity 为 AI 原生浏览器 Comet 融资 2 亿美元，定位为 AI Agent 经济的入口——Agent 从这里开始任务、完成购买、代表用户操作。",
+      "link": "https://opentools.ai/news/anthropic-claude-code-creator-manages-tens-thousands-ai-agents",
+      "sources": [
+        "🔗 OpenTools"
+      ],
+      "additional_links": [],
+      "heat_level": "low",
+      "stars": 1
+    },
+    {
+      "rank": 14,
+      "title": "Meta 发布 Business Agent + Creator Assistant",
+      "description": "Meta 推出面向所有企业规模的 Business Agent，覆盖 WhatsApp/Messenger/Instagram，已超 100 万家企业使用。同时发布 Creator Assistant，为创作者提供 AI 头脑风暴伙伴。",
+      "link": "https://about.fb.com/news/2026/06/meta-business-agent/",
+      "sources": [
+        "🔗 Meta 官方",
+        "🔗 Engadget"
+      ],
+      "additional_links": [
+        {
+          "url": "https://www.engadget.com/2187615/meta-creator-assistant/",
+          "source": "🔗 Engadget"
+        }
+      ],
+      "heat_level": "low",
+      "stars": 1
+    },
+    {
+      "rank": 15,
+      "title": "Microsoft Foundry 上线 11,000+ 模型，Claude 进入 Excel Agent 模式",
+      "description": "Microsoft 完成 Foundry 目录构建，整合 11,000+ 模型，Claude Opus 4.8 和 GPT-5.5 均已上线。同时宣布 Majorana 2 量子芯片可靠性提升 1000 倍。",
+      "link": "https://www.buildfastwithai.com/blogs/ai-news-today-june-8-2026",
+      "sources": [
+        "🔗 BuildFastWithAI"
+      ],
+      "additional_links": [],
+      "heat_level": "low",
+      "stars": 1
+    },
+    {
+      "rank": 16,
+      "title": "OpenAI 前沿模型和 Codex 正式登陆 AWS",
+      "description": "OpenAI 前沿模型和 Codex 在 AWS 全面可用，企业可直接通过 AWS 安全/合规/计费流程部署 OpenAI 能力。",
+      "link": "https://openai.com/index/openai-frontier-models-and-codex-are-now-available-on-aws/",
+      "sources": [
+        "🔗 OpenAI Blog"
+      ],
+      "additional_links": [],
+      "heat_level": "low",
+      "stars": 1
+    },
+    {
+      "rank": 17,
+      "title": "美国国防部测试 OpenAI 和 Google 模型，考虑替代 Anthropic Claude",
+      "description": "五角大楼确认正在测试 OpenAI 和 Google 模型，评估其在机密系统中的表现，可能取代当前使用的 Anthropic Claude。",
+      "link": "https://www.buildfastwithai.com/blogs/ai-news-today-june-8-2026",
+      "sources": [
+        "🔗 BuildFastWithAI"
+      ],
+      "additional_links": [],
+      "heat_level": "low",
+      "stars": 1
+    },
+    {
+      "rank": 18,
+      "title": "2026 年裁员超 15 万，AI 推动&quot;一人创业潮&quot;",
+      "description": "2026 年科技裁员达 15 万人（2023 年初以来最严重），但同一批 AI 工具正催生新一波&quot;一人公司&quot;浪潮——Solo 创始人利用 AI Agent 构建并出售价值数百万美元的公司。",
+      "link": "https://opentools.ai/news/anthropic-claude-code-creator-manages-tens-thousands-ai-agents",
+      "sources": [
+        "🔗 OpenTools"
+      ],
+      "additional_links": [],
+      "heat_level": "low",
+      "stars": 1
+    },
+    {
+      "rank": 19,
+      "title": "Sam Altman 的眼科身份验证公司 Tools for Humanity 裁员",
+      "description": "OpenAI 正走向 IPO，但 Altman 的另一家公司 Tools for Humanity 因人脸识别收入困难而裁员。",
+      "link": "https://techcrunch.com/2026/06/08/as-openai-files-for-ipo-sam-altmans-eye-scanning-company-is-doing-layoffs-report-says/",
+      "sources": [
+        "🔗 TechCrunch"
+      ],
+      "additional_links": [],
+      "heat_level": "low",
+      "stars": 1
+    },
+    {
+      "rank": 20,
+      "title": "Colorado AI Act — 首个美国 AI 法规截止日期倒计时 22 天",
+      "description": "科罗拉多州 AI 法案于 6 月 30 日生效，是美国首个正式生效的州级 AI 法规。",
+      "link": "https://www.buildfastwithai.com/blogs/ai-news-today-june-8-2026",
+      "sources": [
+        "🔗 BuildFastWithAI"
+      ],
+      "additional_links": [],
+      "heat_level": "low",
+      "stars": 1
+    },
+    {
+      "rank": 21,
+      "title": "EU AI Act 8 月 2 日生效 — 55 天后全球最大 AI 执法事件",
+      "description": "欧盟 AI 法案第 50 条透明度义务指南已发布，距 8 月 2 日正式生效仅剩 55 天，将影响高风险领域：就业、医疗、金融、教育、住房和法律服务。",
+      "link": "https://digital-strategy.ec.europa.eu/en/library/draft-guidelines-implementation-transparency-obligations-applicable-to-certain-ai-systems-under-article-50-ai-act",
+      "sources": [
+        "🔗 EU 官方"
+      ],
+      "additional_links": [],
+      "heat_level": "low",
+      "stars": 1
+    },
+    {
+      "rank": 22,
+      "title": "Microsoft 开源工具被黑客攻击，AI 开发者密码遭泄露",
+      "description": "Microsoft 关闭数十个 Azure 和 AI 编码工具的 GitHub 仓库，据报遭到黑客攻击窃取密码。",
+      "link": "https://techcrunch.com/2026/06/08/microsofts-open-source-tools-were-hacked-to-steal-passwords-of-ai-developers/",
+      "sources": [
+        "🔗 TechCrunch"
+      ],
+      "additional_links": [],
+      "heat_level": "low",
+      "stars": 1
+    }
+  ]
+}

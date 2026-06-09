@@ -1,0 +1,39 @@
+﻿{
+    "generated_at":  "2026-06-09T16:07:43+08:00",
+    "total_days":  1,
+    "latest":  {
+                   "date":  "2026-06-09",
+                   "data_path":  "2026/06/09/data.json",
+                   "total":  22,
+                   "preview":  "Tim Cook 告别演讲：Apple WWDC 2026 发布 Siri AI，底层架构接入 Google Gemini | OpenAI 跟随 Anthropic 秘密提交 IPO 招股书 (S-1)，目标估值 1 万亿美元 | SpaceX IPO 定价 135 美元，估值 1.75 万亿美元，史上最大 IPO"
+               },
+    "years":  [
+                  {
+                      "year":  "2026",
+                      "months":  [
+                                     {
+                                         "month":  "06",
+                                         "label":  "Jun",
+                                         "days":  [
+                                                      {
+                                                          "day":  "09",
+                                                          "date":  "2026-06-09",
+                                                          "total":  22,
+                                                          "weekday":  "Tue",
+                                                          "data_path":  "2026/06/09/data.json"
+                                                      }
+                                                  ]
+                                     }
+                                 ]
+                  }
+              ],
+    "weeks":  [
+                  {
+                      "week_id":  "2026-W24",
+                      "data_path":  "weekly/2026-W24/data.json",
+                      "range":  "06-08 ~ 06-14",
+                      "total":  22
+                  }
+              ],
+    "current_week":  "2026-W24"
+}
